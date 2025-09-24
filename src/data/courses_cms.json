@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "stream": "Science",
+      "degrees": [
+        {
+          "name": "B.Sc.",
+          "subjects": [
+            "Chemistry",
+            "Physics",
+            "Zoology",
+            "Botany"
+          ]
+        }
+      ]
+    },
+    {
+      "stream": "Arts",
+      "degrees": [
+        {
+          "name": "B.A.",
+          "subjects": [
+            "Hindi",
+            "English",
+            "History"
+          ]
+        }
+      ]
+    },
+    {
+      "stream": "Commerce",
+      "degrees": [
+        {
+          "name": "B.Com.",
+          "subjects": [
+            "Accounting",
+            "Economics"
+          ]
+        }
+      ]
+    }
+  ]
+}

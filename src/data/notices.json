@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "date": "2025-09-10",
+    "title": "Admissions 2025\u201326: Undergraduate Programs",
+    "summary": "Apply online for BA, BSc, BCom programs. Merit list schedule published.",
+    "category": "Admissions",
+    "link": ""
+  },
+  {
+    "id": 2,
+    "date": "2025-08-30",
+    "title": "Fee Payment Window \u2013 Semester I & III",
+    "summary": "Students are advised to pay fees before the due date to avoid late charges.",
+    "category": "Finance",
+    "link": ""
+  },
+  {
+    "id": 3,
+    "date": "2025-08-15",
+    "title": "Independence Day Celebrations",
+    "summary": "Flag hoisting ceremony followed by cultural events in the auditorium.",
+    "category": "Events",
+    "link": ""
+  },
+  {
+    "id": 4,
+    "date": "2025-07-20",
+    "title": "Internal Exam Timetable",
+    "summary": "Timetable for mid-semester exams is released.",
+    "category": "Examinations",
+    "link": ""
+  },
+  {
+    "id": 5,
+    "date": "2025-07-05",
+    "title": "Library Cards Distribution",
+    "summary": "New students can collect library cards from the Library counter.",
+    "category": "Library",
+    "link": ""
+  },
+  {
+    "id": 6,
+    "date": "2025-06-25",
+    "title": "Anti-Ragging Undertaking Reminder",
+    "summary": "All students must submit the anti-ragging undertaking online.",
+    "category": "General",
+    "link": ""
+  }
+]

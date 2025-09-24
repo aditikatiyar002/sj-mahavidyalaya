@@ -1,0 +1,41 @@
+{
+  "Science": {
+    "B.Sc.": ["Chemistry", "Physics", "Mathematics", "Zoology", "Botany", "Military Science"],
+    "M.Sc.": ["Chemistry", "Physics", "Mathematics", "Zoology", "Botany"]
+  },
+  "Arts": {
+    "B.A.": [
+      "Education", "Sociology", "Economics", "History",
+      "Drawing & Painting", "Military Science",
+      "Hindi", "English", "Political Science",
+      "Home Science", "Geography", "Psychology"
+    ],
+    "M.A.": [
+      "Education", "Hindi", "Sociology", "English",
+      "Economics", "Political Science",
+      "History", "Geography", "Home Science", "Drawing & Painting"
+    ]
+  },
+  "Commerce": {
+    "B.Com.": [],
+    "M.Com.": []
+  },
+  "Pharmacy": {
+    "D.Pharm. (Diploma in Pharmacy)": [],
+    "B.Pharm. (Bachelor in Pharmacy)": []
+  },
+  "Law": {
+    "LL.B. (3 Years)": [],
+    "B.A. LL.B. (5 Years)": []
+  },
+  "Computer": {
+    "B.C.A.": []
+  },
+  "Teacher Education": {
+    "B.Ed.": [],
+    "D.El.Ed. / B.T.C.": []
+  },
+  "NCC": {
+    "UP 55 Battalion": ["Senior Division"]
+  }
+}

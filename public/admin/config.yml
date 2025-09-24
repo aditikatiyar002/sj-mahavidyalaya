@@ -1,0 +1,132 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "notices"
+    label: "Notices"
+    file: "src/data/notices.json"
+    format: "json"
+    editor: { preview: false }
+    fields:
+      - label: "Items"
+        name: "items"
+        widget: "list"
+        collapsed: true
+        fields:
+          - { label: "Date", name: "date", widget: "date" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Summary", name: "summary", widget: "text", required: false }
+          - { label: "Category", name: "category", widget: "string", required: false, default: "General" }
+          - { label: "Link", name: "link", widget: "string", required: false }
+
+  - name: "events"
+    label: "Events"
+    file: "src/data/events.json"
+    format: "json"
+    editor: { preview: false }
+    fields:
+      - label: "Items"
+        name: "items"
+        widget: "list"
+        collapsed: true
+        fields:
+          - { label: "Date", name: "date", widget: "date" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Venue", name: "venue", widget: "string", required: false }
+          - { label: "Blurb", name: "blurb", widget: "text", required: false }
+          - { label: "Image", name: "image", widget: "image", required: false }
+          - { label: "Link", name: "link", widget: "string", required: false }
+
+  - name: "home"
+    label: "Homepage Settings"
+    file: "src/data/home.json"
+    format: "json"
+    editor: { preview: false }
+    fields:
+      - label: "Hero"
+        name: "hero"
+        widget: "object"
+        fields:
+          - { label: "Title", name: "title", widget: "string", default: "Welcome to SJ Mahavidyalaya" }
+          - { label: "Subtitle", name: "subtitle", widget: "text", required: false }
+      - label: "YouTube"
+        name: "youtube"
+        widget: "object"
+        fields:
+          - { label: "Channel URL", name: "channel", widget: "string", default: "https://www.youtube.com/@SJMahavidyalaya" }
+          - { label: "Featured Video ID", name: "videoId", widget: "string", required: false }
+      - label: "Counters"
+        name: "counters"
+        widget: "list"
+        fields:
+          - { label: "Icon", name: "icon", widget: "string", default: "⭐" }
+          - { label: "Value", name: "value", widget: "number" }
+          - { label: "Suffix", name: "suffix", widget: "string", required: false, default: "+" }
+          - { label: "Label", name: "label", widget: "string" }
+
+  - name: "facilities"
+    label: "Facilities"
+    file: "src/data/facilities.json"
+    format: "json"
+    editor: { preview: false }
+    fields:
+      - label: "Facilities"
+        name: "items"
+        widget: "list"
+        collapsed: true
+        fields:
+          - { label: "Category", name: "category", widget: "string" }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Image (path or URL)", name: "img", widget: "image", required: false }
+          - { label: "Hours", name: "hours", widget: "string", required: false }
+          - { label: "Location", name: "location", widget: "string", required: false }
+          - label: "Features"
+            name: "features"
+            widget: "list"
+            field: { label: "Feature", name: "feature", widget: "string" }
+          - label: "Downloads"
+            name: "downloads"
+            widget: "list"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "Link", name: "href", widget: "string" }
+          - label: "Gallery"
+            name: "gallery"
+            widget: "list"
+            field: { label: "Image", name: "image", widget: "image" }
+      - label: "FAQ"
+        name: "faq"
+        widget: "list"
+        fields:
+          - { label: "Question", name: "q", widget: "string" }
+          - { label: "Answer", name: "a", widget: "text" }
+
+  - name: "coursesCms"
+    label: "Courses"
+    file: "src/data/courses_cms.json"
+    format: "json"
+    editor: { preview: false }
+    fields:
+      - label: "Streams"
+        name: "items"
+        widget: "list"
+        collapsed: true
+        fields:
+          - { label: "Stream", name: "stream", widget: "string" }
+          - label: "Degrees"
+            name: "degrees"
+            widget: "list"
+            fields:
+              - { label: "Degree Name", name: "name", widget: "string" }
+              - label: "Subjects"
+                name: "subjects"
+                widget: "list"
+                field: { label: "Subject", name: "subject", widget: "string" }

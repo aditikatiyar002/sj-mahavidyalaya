@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "category": "Academic",
+      "title": "Central Library",
+      "img": "/uploads/library.jpg",
+      "hours": "Mon\u2013Sat: 9:30 AM \u2013 4:30 PM",
+      "location": "Library Block",
+      "features": [
+        "50,000+ books & journals",
+        "Reading room & reference"
+      ],
+      "downloads": [
+        {
+          "label": "Library Rules",
+          "href": "#"
+        }
+      ],
+      "gallery": []
+    },
+    {
+      "category": "Sports & Recreation",
+      "title": "Sports Ground",
+      "img": "/uploads/sports.jpg",
+      "hours": "Morning & Evening",
+      "location": "Sports Complex",
+      "features": [
+        "Cricket, Football",
+        "Athletics"
+      ],
+      "downloads": [
+        {
+          "label": "Ground Booking Form",
+          "href": "#"
+        }
+      ],
+      "gallery": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "How can I book the auditorium or sports ground?",
+      "a": "Submit the booking form to the office. Approval is subject to availability and schedule."
+    },
+    {
+      "q": "How do I join NCC or a club?",
+      "a": "Watch admission notices or contact the ANO/Cultural Cell. Enrollment opens at the start of the session."
+    }
+  ]
+}

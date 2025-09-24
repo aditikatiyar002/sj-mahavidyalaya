@@ -1,0 +1,21 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container-default { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.btn-primary { @apply inline-flex items-center justify-center rounded-xl bg-sjblue text-white px-5 py-2.5 font-medium shadow-soft hover:bg-sjnavy transition; }
+.btn-outline { @apply inline-flex items-center justify-center rounded-xl border border-sjblue text-sjblue px-5 py-2.5 font-medium hover:bg-sjblue hover:text-white transition; }
+
+
+/* --- News Bulletin vertical ticker --- */
+@keyframes sj-scroll-y {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); } /* because we render the list twice */
+}
+.news-ticker {
+  animation: sj-scroll-y 28s linear infinite;
+}
+.news-ticker:hover {
+  animation-play-state: paused; /* pause on hover */
+}

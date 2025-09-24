@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "date": "2025-10-05",
+      "title": "Science Exhibition",
+      "venue": "Science Block",
+      "blurb": "Student projects and live demos.",
+      "image": "/uploads/science.jpg",
+      "link": ""
+    },
+    {
+      "date": "2025-11-14",
+      "title": "Cultural Fest",
+      "venue": "Main Stage & Auditorium",
+      "blurb": "Music, dance, theatre and fine arts exhibition.",
+      "image": "/uploads/cultural.jpg",
+      "link": ""
+    }
+  ]
+}

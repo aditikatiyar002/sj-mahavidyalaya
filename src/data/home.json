@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "title": "Welcome to SJ Mahavidyalaya",
+    "subtitle": "A modern campus fostering academic excellence, values and innovation."
+  },
+  "youtube": {
+    "channel": "https://www.youtube.com/@SJMahavidyalaya",
+    "videoId": ""
+  },
+  "counters": [
+    {
+      "icon": "\ud83c\udfc6",
+      "value": 162,
+      "suffix": "+",
+      "label": "Years Imparting Education"
+    },
+    {
+      "icon": "\ud83d\udc69\u200d\ud83c\udfeb",
+      "value": 50,
+      "suffix": "+",
+      "label": "Faculties"
+    },
+    {
+      "icon": "\ud83d\udc68\u200d\ud83c\udf93",
+      "value": 4000,
+      "suffix": "+",
+      "label": "Students"
+    },
+    {
+      "icon": "\ud83d\udcda",
+      "value": 6,
+      "suffix": "+",
+      "label": "Available Courses"
+    }
+  ]
+}
